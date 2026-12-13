@@ -5,7 +5,7 @@
 {{--    Close button (mobile)   --}}
     <button type="button"
             class="btn btn-sm btn-outline-secondary d-md-none mb-3"
-            onclick="document.getElementById('adminSidebar').classList.add('d-none')">
+            onclick="toggleSidebar()">
         ✕
     </button>
 {{--    End of Close button (mobile)    --}}

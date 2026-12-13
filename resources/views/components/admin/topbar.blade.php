@@ -6,7 +6,7 @@
         {{--     Hamburger (mobile)     --}}
         <button type="button"
             class="btn btn-outline-secondary d-md-none"
-            onclick="openSidebar()">
+            onclick="toggleSidebar()">
             ☰
         </button>
         {{--     End of Hamburger (mobile)     --}}
