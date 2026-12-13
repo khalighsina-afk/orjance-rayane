@@ -12,7 +12,7 @@
     <div class="admin-content">
         <x-admin.topbar :pageTitle="$pageTitle ?? 'داشبورد'" />
         <main class="p-4">
-        {{--{{ $slot }}--}}
+        {{ $slot }}
         </main>
     </div>
 </body>

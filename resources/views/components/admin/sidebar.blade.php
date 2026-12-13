@@ -10,10 +10,13 @@
     </button>
 {{--    End of Close button (mobile)    --}}
 
-    <h5 class="text-white mb-4">اورژانس رایانه</h5>
+    <a href="{{ route('admin.dashboard') }}" class="d-block text-white text-decoration-none fs-5 fw-bold mb-4">
+        اورژانس رایانه
+    </a>
     <ul class="nav flex-column gap-1">
-        <li>asdjlkajf</li>
-        <li>asdjlkajf</li>
+        <li class="nav-item">
+            <a href="{{ route('admin.products.index') }}" class="nav-link text-white rounded px-3 py-2 ">محصولات</a>
+        </li>
         <li>asdjlkajf</li>
         <li>asdjlkajf</li>
     </ul>

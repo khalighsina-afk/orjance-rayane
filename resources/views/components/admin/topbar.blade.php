@@ -1,4 +1,4 @@
-@props(['pageTitle'=>'داشبورد'])
+@props(['pageTitle'=>null])
 
 <nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom px-4">
     <div class="container-fluid">
