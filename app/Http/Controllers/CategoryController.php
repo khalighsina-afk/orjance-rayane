@@ -13,4 +13,14 @@ class CategoryController extends Controller
 
         return view('admin.products.index', ['categories' => $categories]);
     }
+
+    public function show(Category $category)
+    {
+        $products = $category->products()->with('category')->get();
+
+        return view('admin.products.show', [
+            'category' => $category,
+            'products' => $products
+        ]);
+    }
 }

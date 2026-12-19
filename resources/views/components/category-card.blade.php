@@ -1,9 +1,9 @@
 @props([
-    'title' => 'عنوان',
+    'category',
     'href'=>'#'
 ])
 
-<a href="{{ $href }}" class="text-decoration-none d-block red-card-hover">
+<a href="{{ route('admin.products.show', $category) }}" class="text-decoration-none d-block red-card-hover">
     <div class="card bg-body-tertiary border-0 text-center h-100 ratio ratio-1x1">
         <div class="card-body d-flex flex-column align-items-center justify-content-center">
 
@@ -13,7 +13,7 @@
                 </div>
 
             {{--     title     --}}
-            <span class="text-white fw-medium">{{ $title }}</span>
+            <span class="text-white fw-medium">{{ $category->name }}</span>
 
         </div>
     </div>

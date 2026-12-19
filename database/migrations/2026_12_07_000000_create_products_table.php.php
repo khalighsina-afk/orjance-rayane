@@ -18,6 +18,7 @@ return new class extends Migration
                 $table->float('price');
                 $table->integer('quantity')->default(0);
                 $table->float('discount')->nullable();
+                $table->foreignId('category_id')->constrained()->cascadeOnDelete();
                 $table->integer('low_stock_threshold')->default(1);
                 $table->timestamps();
 
