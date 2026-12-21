@@ -3,7 +3,7 @@
     'inCategory' => 'true'
 ])
 
-<a href="#" class="text-decoration-none d-block mb-3 red-card-hover">
+<a href="{{ route('admin.products.product-show', $product) }}" class="text-decoration-none d-block mb-3 red-card-hover">
     <div class="card bg-body-tertiary border-0">
         <div class="card-body d-flex gap-3">
 

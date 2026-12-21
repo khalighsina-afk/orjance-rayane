@@ -17,7 +17,5 @@
         <li class="nav-item">
             <a href="{{ route('admin.products.index') }}" class="nav-link text-white rounded px-3 py-2 ">محصولات</a>
         </li>
-        <li>asdjlkajf</li>
-        <li>asdjlkajf</li>
     </ul>
 </aside>
