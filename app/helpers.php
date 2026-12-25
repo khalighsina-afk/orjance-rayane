@@ -1,0 +1,12 @@
+<?php
+    function toShamsi($date)
+    {
+        return \Morilog\Jalali\Jalalian::fromDateTime($date)->format('H:i j/F/Y ');
+    }
+
+    function toPersianNumbers($string)
+    {
+        $latin = ['0', '1', '2', '3', '4', '5', '6', '7', '8', '9'];
+        $persian = ['۰', '۱', '۲', '۳', '۴', '۵', '۶', '۷', '۸', '۹'];
+        return str_replace($latin, $persian, $string);
+    }

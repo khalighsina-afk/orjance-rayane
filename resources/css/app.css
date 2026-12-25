@@ -30,6 +30,24 @@
     --bs-primary: #C3423F;
     --bs-danger: #833436;
 }
+
+.text-alabaster {
+    color: #DFE0E2;
+}
+
+.text-silver {
+    color: #C9CCCF;
+}
+
+.text-tomato {
+    color: #C3423F;
+}
+
+.text-dusty-rose {
+    color: #BE7474;
+}
+
+
 .btn-search {
     background-color: #C3423F; /* Tomato Jam */
     border-color: #C3423F;
