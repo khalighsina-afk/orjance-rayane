@@ -20,6 +20,7 @@
 
 :root {
     --bs-primary: #C3423F;
+    --btn-primary-glow: #8f2e2c;
     --bs-danger: #833436;
     --bs-success: #BE7474;
 }
@@ -29,6 +30,24 @@
     --bs-body-color: #DFE0E2;
     --bs-primary: #C3423F;
     --bs-danger: #833436;
+}
+
+.btn-primary {
+    --bs-btn-bg: #C3423F;
+    --bs-btn-border-color: #C3423F;
+    --bs-btn-hover-bg: #a83634;
+    --bs-btn-hover-border-color: #a83634;
+    --bs-btn-active-bg: #a83634;
+    --bs-btn-active-border-color: #a83634;
+    --bs-btn-disabled-bg: #C3423F;
+    --bs-btn-disabled-border-color: #C3423F;
+}
+
+
+
+.btn-hover:hover{
+    transition: 0.3s ease-in-out;
+    box-shadow: 0 0 10px 4px var(--bs-btn-bg);
 }
 
 .text-alabaster {
@@ -91,6 +110,16 @@
     margin-right: 0;
 }
 
+.wide-card-3d {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transform-style: preserve-3d;
+    perspective: 1000px;
+}
+
+.wide-card-3d:hover {
+    transform: translateY(-4px) rotateX(2deg);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.4);
+}
 .red-card-hover{
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }

@@ -10,15 +10,18 @@ use Illuminate\Database\Eloquent\Factories\Factory;
  */
 class CustomerFactory extends Factory
 {
-    /**
-     * Define the model's default state.
-     *
-     * @return array<string, mixed>
-     */
+
     public function definition(): array
     {
         return [
-            //
-        ];
+            'first_name' => fake()->randomElement(['ممد', 'علی', 'مرضا', 'سینا', 'معین', 'ایلیا', 'سکینه', 'صغری', 'صولت', 'فاطمه صادات',
+                'یاسینک', 'اسم دختر', 'اسم پسر', 'اسم نان باینری', 'اسم بانان باینری', 'نان بربری',]),
+            'last_name' => fake()->randomElement(['پوردهقان','پورولی','خلیق','میرایی','زنباز','دخترکش','پسرکش','ادمکش','جعفری','پیازی','ممدی','واحد',
+                'دوانلو','سوختانلو','رجبلو','لو','فامیلی','همسایه']),
+            'email' => fake()->email(),
+            'address' => 'تهرون، درخونگاه',
+            'phone' => fake()->phoneNumber(),
+            'description'=>'توضیحات مشتری'
+            ];
     }
 }

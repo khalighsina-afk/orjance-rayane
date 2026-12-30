@@ -1,21 +1,20 @@
-<x-layouts.admin :pageTitle="$product->name">
-    <x-admin.page-header :title="$product->name">
-
-        {{--edit and delete buttons--}}
-
+<x-layouts.admin >
+    <x-admin.page-header :title="$product->name" :category="$product->category">
+        <x-button href="#" color="primary"><i class="bi bi-pencil"></i></x-button>
+        <x-button href="#" color="danger"><i class="bi bi-x-octagon"></i></x-button>
+        <x-button href="#" color="success"><i class="bi bi-plus"></i></x-button>
     </x-admin.page-header>
 
 
     {{--     Main info     --}}
 
-
-    <div class="row g-4 align-items-start">
+    <div class="d-flex flex-column flex-md-row gap-2 gap-md-4 align-items-start">
         {{--image--}}
-        <div class="col-12 col-md-4">
+        <div class="text-center text-md-start p-2" style="flex-shrink: 0;">
             <x-product-image :width="300"/>
         </div>
 
-        <div class="col-12 col-md-8">
+        <div class="flex-grow-1">
             <h3 class="mb-4">
                 <span class="text-secondary small ">عنوان:</span>
                 <span class="text-silver fw-bold">{{ $product->name }}</span>
@@ -39,8 +38,9 @@
     </div>
 
     {{--      Description      --}}
-    <div class="mt-4">
-        {{--Description--}}
+    <div class="mt-4 ">
+        <h5 class="text-secondary text-alabaster">توضیحات</h5>
+        <x-product-description description="{{$product->description}}" />
     </div>
 
     {{--      Purchase history      --}}

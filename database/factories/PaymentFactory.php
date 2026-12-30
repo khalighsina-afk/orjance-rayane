@@ -3,6 +3,7 @@
 namespace Database\Factories;
 
 use App\Models\Payment;
+use App\Models\Purchase;
 use Illuminate\Database\Eloquent\Factories\Factory;
 
 /**
@@ -18,7 +19,12 @@ class PaymentFactory extends Factory
     public function definition(): array
     {
         return [
-            //
+            'purchase_id' => Purchase::factory(),
+            'amount' => fake()->randomFloat(2, 100000, 50000000),
+            'paid_at' => now(),
+            'method' => fake()->randomElement(['cash', 'card', 'installment']),
+            'discount'=> fake()->numberBetween(0, 100),
+            'note' => 'یادداشت پراخت'
         ];
     }
 }

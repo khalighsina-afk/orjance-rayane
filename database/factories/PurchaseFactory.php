@@ -2,7 +2,9 @@
 
 namespace Database\Factories;
 
+use App\Models\Customer;
 use App\Models\Purchase;
+use App\Models\User;
 use Illuminate\Database\Eloquent\Factories\Factory;
 
 /**
@@ -18,7 +20,10 @@ class PurchaseFactory extends Factory
     public function definition(): array
     {
         return [
-            //
+            'customer_id' => Customer::factory(),
+            'user_id' => User::factory(),
+            'total' => fake()->randomFloat(2, 10000, 1000000),
+            'note' => 'یادداشت خرید'
         ];
     }
 }

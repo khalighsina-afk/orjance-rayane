@@ -2,11 +2,13 @@
 
 namespace Database\Factories;
 
-use App\Models\Purchase_item;
+use App\Models\Product;
+use App\Models\Purchase;
+use App\Models\PurchaseItem;
 use Illuminate\Database\Eloquent\Factories\Factory;
 
 /**
- * @extends Factory<Purchase_item>
+ * @extends Factory<PurchaseItem>
  */
 class PurchaseItemFactory extends Factory
 {
@@ -18,7 +20,10 @@ class PurchaseItemFactory extends Factory
     public function definition(): array
     {
         return [
-            //
+            'purchase_id' => Purchase::factory(),
+            'product_id' => Product::factory(),
+            'quantity' => fake()->numberBetween(1, 100),
+            'price' => fake()->randomFloat(2, 10000, 1000000),
         ];
     }
 }

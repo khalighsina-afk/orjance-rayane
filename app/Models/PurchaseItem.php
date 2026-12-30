@@ -10,7 +10,7 @@ class PurchaseItem extends Model
 {
     /** @use HasFactory<\Database\Factories\PurchaseItemFactory> */
 
-
+    use hasFactory;
     protected $fillable = ['purchase_id', 'product_id', 'quantity', 'price'];
     public function purchases(): BelongsTo
     {

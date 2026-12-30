@@ -17,7 +17,7 @@ return new class extends Migration
             $table->foreignIdFor(PaymentPlan::class)->constrained()->cascadeOnDelete();
             $table->decimal('amount', 10, 2)->default(0);
             $table->dateTime('due_date')->nullable();
-            $table->dateTime('payed_at')->nullable();
+            $table->dateTime('paid_at')->nullable();
             $table->enum('status', ['pending', 'paid', 'overdue'])->default('pending');
             $table->timestamps();
         });
