@@ -1,6 +1,6 @@
 <x-layouts.admin >
     <x-admin.page-header :title="$product->name" :category="$product->category">
-        <x-button href="#" color="primary"><i class="bi bi-pencil"></i></x-button>
+        <x-button href="#"><i class="bi bi-pencil"></i></x-button>
         <x-button href="#" color="danger"><i class="bi bi-x-octagon"></i></x-button>
         <x-button href="#" color="success"><i class="bi bi-plus"></i></x-button>
     </x-admin.page-header>
